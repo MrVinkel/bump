@@ -4,6 +4,6 @@
     "go@1.27.4",
     "gotestsum@1.13.0",
     "gocover-cobertura@1.5.0",
-    "golangci-lint@2.15.0"
+    "golangci-lint@2.16.0"
   ]
 }
