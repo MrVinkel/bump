@@ -2,12 +2,12 @@
   "lockfile_version": "1",
   "packages": {
     "github:NixOS/nixpkgs/nixpkgs-unstable": {
-      "last_modified": "2026-12-11T21:24:11Z",
-      "resolved": "github:NixOS/nixpkgs/5845f98838c97f955775009bea141c8e442b692c?lastModified=1797024251&narHash=sha256-9VCZAHS3oQT7vzDKhjNkBHUmtvBx%2F83xRaDsR0%2BqYyc%3D"
+      "last_modified": "2026-12-17T07:46:21Z",
+      "resolved": "github:NixOS/nixpkgs/1e69be93f90631933f1b6cb823bc985c152d2575?lastModified=1797493581&narHash=sha256-HMxPvn%2BE8xe2pPmMSAfY5wTMsLiTMo8adcwFCTZ0T9A%3D"
     },
     "go@1.27.4": {
-      "last_modified": "2026-11-28T20:25:06Z",
-      "resolved": "github:NixOS/nixpkgs/9de57ddbd4f8f6001f08020a2db0187e2e499888#go",
+      "last_modified": "2026-12-17T07:46:21Z",
+      "resolved": "github:NixOS/nixpkgs/1e69be93f90631933f1b6cb823bc985c152d2575#go",
       "source": "devbox-search",
       "version": "1.27.4",
       "systems": {
@@ -15,37 +15,37 @@
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/qrmxnhas12vyy551rv07zcwi6w91jykx-go-1.27.4",
+              "path": "/nix/store/kv03fz2kv2wg3g3829mqrihds313qysg-go-1.27.4",
               "default": true
             }
           ],
-          "store_path": "/nix/store/qrmxnhas12vyy551rv07zcwi6w91jykx-go-1.27.4"
+          "store_path": "/nix/store/kv03fz2kv2wg3g3829mqrihds313qysg-go-1.27.4"
         },
         "aarch64-linux": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/aaa80c8sj82cqbjr0k185w3d793fk97z-go-1.27.4",
+              "path": "/nix/store/cq4aapfqc2accv4q3s3y0cpx9bkn09as-go-1.27.4",
               "default": true
             }
           ],
-          "store_path": "/nix/store/aaa80c8sj82cqbjr0k185w3d793fk97z-go-1.27.4"
+          "store_path": "/nix/store/cq4aapfqc2accv4q3s3y0cpx9bkn09as-go-1.27.4"
         },
         "x86_64-linux": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/94mdpmz6bvm0mib9db3b2shbf4dlzlzf-go-1.27.4",
+              "path": "/nix/store/92zssd8lndv5r3p3yils8iyl19wy51vy-go-1.27.4",
               "default": true
             }
           ],
-          "store_path": "/nix/store/94mdpmz6bvm0mib9db3b2shbf4dlzlzf-go-1.27.4"
+          "store_path": "/nix/store/92zssd8lndv5r3p3yils8iyl19wy51vy-go-1.27.4"
         }
       }
     },
     "gocover-cobertura@1.5.0": {
-      "last_modified": "2026-11-29T13:33:18Z",
-      "resolved": "github:NixOS/nixpkgs/d9479961b0aad699cf4ab2f6b5b4d8751dabeaea#gocover-cobertura",
+      "last_modified": "2026-12-17T07:46:21Z",
+      "resolved": "github:NixOS/nixpkgs/1e69be93f90631933f1b6cb823bc985c152d2575#gocover-cobertura",
       "source": "devbox-search",
       "version": "1.5.0",
       "systems": {
@@ -53,21 +53,21 @@
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/gzqmjx9md0y6ng341jm1bkl79kg0slmw-gocover-cobertura-1.5.0",
+              "path": "/nix/store/izhrg9jj4pdhs9hy8lamcd6kf883xkdl-gocover-cobertura-1.5.0",
               "default": true
             }
           ],
-          "store_path": "/nix/store/gzqmjx9md0y6ng341jm1bkl79kg0slmw-gocover-cobertura-1.5.0"
+          "store_path": "/nix/store/izhrg9jj4pdhs9hy8lamcd6kf883xkdl-gocover-cobertura-1.5.0"
         },
         "aarch64-linux": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/rvx4hy7cwykibd8zznyz4q06crlws1x3-gocover-cobertura-1.5.0",
+              "path": "/nix/store/clcf5yfd41l8q2hrkxsbnz0w347wyrf0-gocover-cobertura-1.5.0",
               "default": true
             }
           ],
-          "store_path": "/nix/store/rvx4hy7cwykibd8zznyz4q06crlws1x3-gocover-cobertura-1.5.0"
+          "store_path": "/nix/store/clcf5yfd41l8q2hrkxsbnz0w347wyrf0-gocover-cobertura-1.5.0"
         },
         "x86_64-darwin": {
           "outputs": [
@@ -83,17 +83,17 @@
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/xzgs40swpd6gx95yhzbmavaxk98cc9ak-gocover-cobertura-1.5.0",
+              "path": "/nix/store/sd21z2lf2kmgv1w41m7gmq4i05sk52si-gocover-cobertura-1.5.0",
               "default": true
             }
           ],
-          "store_path": "/nix/store/xzgs40swpd6gx95yhzbmavaxk98cc9ak-gocover-cobertura-1.5.0"
+          "store_path": "/nix/store/sd21z2lf2kmgv1w41m7gmq4i05sk52si-gocover-cobertura-1.5.0"
         }
       }
     },
     "golangci-lint@2.16.0": {
-      "last_modified": "2026-12-10T05:00:50Z",
-      "resolved": "github:NixOS/nixpkgs/aa994752b26810444f71141fd14eb427c0748824#golangci-lint",
+      "last_modified": "2026-12-17T07:46:21Z",
+      "resolved": "github:NixOS/nixpkgs/1e69be93f90631933f1b6cb823bc985c152d2575#golangci-lint",
       "source": "devbox-search",
       "version": "2.16.0",
       "systems": {
@@ -101,37 +101,37 @@
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/g5221kzp0qa4k0m3vbn1r95r7y008nak-golangci-lint-2.16.0",
+              "path": "/nix/store/rp1wls0lr5b9fdrzd62ra6naqgxdm4pz-golangci-lint-2.16.0",
               "default": true
             }
           ],
-          "store_path": "/nix/store/g5221kzp0qa4k0m3vbn1r95r7y008nak-golangci-lint-2.16.0"
+          "store_path": "/nix/store/rp1wls0lr5b9fdrzd62ra6naqgxdm4pz-golangci-lint-2.16.0"
         },
         "aarch64-linux": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/sa3kp8b6j1xykc9hz9ipn2qsixhl6g1h-golangci-lint-2.16.0",
+              "path": "/nix/store/rcm3xd3ind2phfqp86waghgcx7gw2h5d-golangci-lint-2.16.0",
               "default": true
             }
           ],
-          "store_path": "/nix/store/sa3kp8b6j1xykc9hz9ipn2qsixhl6g1h-golangci-lint-2.16.0"
+          "store_path": "/nix/store/rcm3xd3ind2phfqp86waghgcx7gw2h5d-golangci-lint-2.16.0"
         },
         "x86_64-linux": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/ivhlwbv3nkphpfq2bs7z7dqsnkia0ziy-golangci-lint-2.16.0",
+              "path": "/nix/store/0vp1j78hawfry2iyk3yxwa8ind1gg39a-golangci-lint-2.16.0",
               "default": true
             }
           ],
-          "store_path": "/nix/store/ivhlwbv3nkphpfq2bs7z7dqsnkia0ziy-golangci-lint-2.16.0"
+          "store_path": "/nix/store/0vp1j78hawfry2iyk3yxwa8ind1gg39a-golangci-lint-2.16.0"
         }
       }
     },
     "gotestsum@1.13.0": {
-      "last_modified": "2026-11-29T13:33:18Z",
-      "resolved": "github:NixOS/nixpkgs/d9479961b0aad699cf4ab2f6b5b4d8751dabeaea#gotestsum",
+      "last_modified": "2026-12-17T07:46:21Z",
+      "resolved": "github:NixOS/nixpkgs/1e69be93f90631933f1b6cb823bc985c152d2575#gotestsum",
       "source": "devbox-search",
       "version": "1.13.0",
       "systems": {
@@ -139,21 +139,21 @@
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/cl6m6p8b404ss0h03pq99bdwh7vij12m-gotestsum-1.13.0",
+              "path": "/nix/store/iy64gblc826y15z36mfc8vf5zsfavhi4-gotestsum-1.13.0",
               "default": true
             }
           ],
-          "store_path": "/nix/store/cl6m6p8b404ss0h03pq99bdwh7vij12m-gotestsum-1.13.0"
+          "store_path": "/nix/store/iy64gblc826y15z36mfc8vf5zsfavhi4-gotestsum-1.13.0"
         },
         "aarch64-linux": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/m7bagm667nw1x775155ng6fsl5x5aqs2-gotestsum-1.13.0",
+              "path": "/nix/store/p2w5iqqc5rkkbx2g9vafg7dsby2q04c0-gotestsum-1.13.0",
               "default": true
             }
           ],
-          "store_path": "/nix/store/m7bagm667nw1x775155ng6fsl5x5aqs2-gotestsum-1.13.0"
+          "store_path": "/nix/store/p2w5iqqc5rkkbx2g9vafg7dsby2q04c0-gotestsum-1.13.0"
         },
         "x86_64-darwin": {
           "outputs": [
@@ -169,11 +169,11 @@
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/9j6w65sgad6xinr7jxxc473x0pf4l4a4-gotestsum-1.13.0",
+              "path": "/nix/store/npa18mlvdqiy35x18fqcadkf964nkaq6-gotestsum-1.13.0",
               "default": true
             }
           ],
-          "store_path": "/nix/store/9j6w65sgad6xinr7jxxc473x0pf4l4a4-gotestsum-1.13.0"
+          "store_path": "/nix/store/npa18mlvdqiy35x18fqcadkf964nkaq6-gotestsum-1.13.0"
         }
       }
     }
